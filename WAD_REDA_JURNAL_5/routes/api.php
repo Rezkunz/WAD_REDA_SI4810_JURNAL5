@@ -17,7 +17,7 @@ use App\Http\Controllers\AuthController;
  */
 
 
-
+Route::apiResource('dvdaudio', DvdaudioController::class);
 Route::middleware('auth:sanctum')->group(function () {
     /**
      * ============2================
@@ -35,7 +35,7 @@ Route::middleware('auth:sanctum')->group(function () {
      */
 
     /**
-     * 
+     *
      * ============6================
      * cassette API routes
      */
