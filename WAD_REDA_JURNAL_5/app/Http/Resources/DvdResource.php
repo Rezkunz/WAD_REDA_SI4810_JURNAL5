@@ -17,7 +17,7 @@ class DvdResource extends JsonResource
         return [
             'id' => $this->id,
             'title' => $this->title,
-            'director' => $this->director,
+            'artist' => $this->artist,
             'year' => $this->year,
             'created_at' => $this->created_at,
             'updated_at' => $this->updated_at,
