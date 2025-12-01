@@ -17,7 +17,7 @@ use App\Http\Controllers\AuthController;
  */
 
 
-
+Route::apiResource('blurays', BlurayController::class);
 Route::middleware('auth:sanctum')->group(function () {
     /**
      * ============2================
@@ -28,7 +28,7 @@ Route::middleware('auth:sanctum')->group(function () {
      * ============4================
      * bluray API routes
      */
-
+    
     /**
      * ============5================
      * dvd API routes
